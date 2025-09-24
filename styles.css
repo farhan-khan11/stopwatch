@@ -1,0 +1,28 @@
+#main{
+    margin-top: 6%;
+}
+
+#timer{
+    color: white;
+    padding: 10px;
+    font-size: 100px;
+}
+
+button{
+    padding: 15px;
+    font-size: 30px;
+    display: inline;
+    margin: 20px;
+    margin-top: 0px;
+    background-color: bisque;
+    border: 3px solid whitesmoke;
+    border-radius: 5px;
+    color: black;
+
+}
+
+button :hover {color : rgb(44, 43, 43)}
+
+body{
+    background-color: black;
+}
